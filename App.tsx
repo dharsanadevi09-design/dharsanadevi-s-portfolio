@@ -3,17 +3,18 @@
 import React, { useEffect, useState } from 'react';
 // import { fetchPortfolioContent } from './services/geminiService'; // REMOVED: No more Gemini
 import { PortfolioData } from './types';
-import Navigation from './components/Navigation';
-import Hero from './components/Hero';
-import About from './components/About';
-import Services from './components/Services';
-import Consultation from './components/Consultation';
-import Skills from './components/Skills';
-import Experience from './components/Experience';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import Login from './components/Login';
-import AdminPanel from './components/AdminPanel';
+// FIX: Adding explicit .tsx extension for reliable build resolution
+import Navigation from './components/Navigation.tsx';
+import Hero from './components/Hero.tsx'; 
+import About from './components/About.tsx';
+import Services from './components/Services.tsx';
+import Consultation from './components/Consultation.tsx';
+import Skills from './components/Skills.tsx';
+import Experience from './components/Experience.tsx';
+import Contact from './components/Contact.tsx';
+import Footer from './components/Footer.tsx';
+import Login from './components/Login.tsx';
+import AdminPanel from './components/AdminPanel.tsx';
 
 type ViewState = 'portfolio' | 'login' | 'admin' | 'talk';
 
