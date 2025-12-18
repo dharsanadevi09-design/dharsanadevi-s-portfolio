@@ -1,0 +1,55 @@
+{
+  "portfolioData": {
+    "name": "Dharsana",
+    "role": "Full Stack Developer",
+    "intro": "Innovative and results-driven developer specializing in modern web technologies.",
+    "aboutMe": "Highly motivated developer with 4 years of experience... (etc)",
+    "headerLogo": "",
+    "heroBackgroundImage": "https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=2069&auto=format&fit=crop",
+    "aboutImage": "https://ik.imagekit.io/et2yistaz/p3.jpg?updatedAt=1765199493035",
+    "resumeLink": "YOUR_RESUME_PDF_LINK",
+    "paymentDetails": "UPI ID: dharsana09@okhdfc\nBank: AAAA BBBB CCCC",
+    "contactEmail": "dharsana09@gmail.com",
+    "footerTitle": "Dharsana Portfolio",
+    "footerText": "Crafting digital experiences with precision.",
+    "education": [
+      {
+        "degree": "B.E",
+        "institution": "AAA",
+        "year": "2024-2028",
+        "score": "8.6",
+        "details": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "React",
+        "icon": "https://cdn.simpleicons.org/react/61DAFB"
+      }
+    ],
+    "projects": [],
+    "experience": [],
+    "certificates": [],
+    "offeredServices": [
+      {
+        "title": "New Service",
+        "description": "web development",
+        "price": "15000"
+      }
+    ],
+    "consultationTopics": [
+      {
+        "id": "1766043016032",
+        "title": "New Topic",
+        "description": "Data science",
+        "price": "599"
+      }
+    ],
+    "socialLinks": [
+      {
+        "platform": "Linkedin",
+        "url": "YOUR_LINKEDIN_URL"
+      }
+    ]
+  }
+}
